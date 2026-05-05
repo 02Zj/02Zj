@@ -1,0 +1,15 @@
+configure sqlite
+update PHP/XAMPP
+manual install composer
+-LARAVEL STEPS-
+composer create-project laravel/laravel myapp
+cd myapp
+php artisan serve
+-DATABASE-
+type nul > database/database.sqlite
+php artisan migrate
+php artisan serve
+
+--TROUBLESHOOTING--
+
+php artisan migrate:fresh
